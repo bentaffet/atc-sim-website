@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <circle cx="512" cy="512" r="480" fill="#1769AA"/>
+  <g fill="#FFFFFF">
+    <!-- Roof and cab, with the blue background showing through the windows. -->
+    <path d="M437 226h150l92 64q12 8 8 23l-35 123H372l-35-123q-4-15 8-23z"/>
+    <path d="M352 436h320v59l-86 49v229H438V544l-86-49z"/>
+    <path d="M382 773h260q34 0 34 34v18H348v-18q0-34 34-34z"/>
+  </g>
+  <g fill="#1769AA">
+    <path d="M366 316h66l25 94h-63z"/>
+    <path d="M447 316h130l-25 94h-80z"/>
+    <path d="M592 316h66l-28 94h-63z"/>
+  </g>
+</svg>
